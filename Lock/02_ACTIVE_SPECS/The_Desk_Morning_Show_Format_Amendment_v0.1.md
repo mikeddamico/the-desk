@@ -34,7 +34,9 @@ The Desk is a personal morning show. Each listener gets one show: an open, hando
 
 > "If someone is hearing this, it's because they paid for it. So there's also an overcorrection version where we try so hard to pretend it's a real show that just coincidentally happens to be covering your teams every day, that you feel it avoiding the words." (Mike, December 4, 2026)
 
-Recorded with these in The Desk channel's notes, December 3, 2026: tier lengths like 8/5/3/1 minutes plus an open and close are illustrative, not fixed; the show doesn't have to be a set length; tier allocation is a blend. The wording of those three is to be checked against his messages before activation.
+> "So we execute the same work in tiered lengths so you can put together (numbers for illustration only) an 8/5/3/1 with open and close and have a ~20 min pod. ... But also, the show doesn't have to be a set length. It can say 'light show today, let's quickly hit our main topic' or whatever." (Mike, December 3, 2026, Eastern time, The Desk channel)
+
+That tier allocation blends the listener's ranking with how big each team's day is (section 5) was proposed to Mike in the same conversation; it is a working default, not his decision.
 
 Under Mike's authority order these product decisions outrank the Lock. They do not by themselves change the Product Thesis, which ranks above them; section 9 drafts the matching Thesis wording for his approval.
 
@@ -73,7 +75,11 @@ A team segment never depends on what is played around it:
 
 ### 4.2 Written once, cut down
 
-For each team and delivery window, the `long` segment is planned and written first. Shorter tiers are cut from it, not written fresh, so every follower of a team hears the same facts and the same story at more or less depth. Each cut is audited on its own: a cut that drops a caveat a kept claim needs fails, as it would for any script under the Claims Policy.
+For each team and delivery window, the `long` segment is planned and written first, one turn at a time, so the running length is always known. The anchor brings it to a close as it nears its target, the way a host with a producer in their ear does, rather than the script being held to a word cap.
+
+`medium` and `short` are cut from the `long` script, not written fresh: each keeps the long script's opening turns up to its target and ends on a fresh anchor turn that cuts in and moves the show on (Mike, December 4, 2026: "Sorry guys, would love to hear that answer, but we have to move on."). A reaction from the host who was cut off may sit under it. The cut-in stops before any "next up" line, because what comes next belongs to the lineup and is written as a handoff (section 6.2). Every follower of a team therefore hears the same facts in the same order, at more or less depth.
+
+Each cut is audited on its own: a cut that drops a caveat a kept claim needs fails, as it would for any script under the Claims Policy.
 
 ### 4.3 What a segment contains
 
