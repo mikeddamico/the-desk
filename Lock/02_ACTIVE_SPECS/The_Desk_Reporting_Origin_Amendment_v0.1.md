@@ -17,7 +17,7 @@ Everything a Desk host says about a sporting question comes from the reporting. 
 - **Predictions** must be a forecast someone in the coverage actually made.
 - **The hosts still sound like hosts.** Wording, questions, jokes, metaphor, rhythm and which arguments to put against each other stay original.
 - **The analyst chair speaks for the journalists and analysts. The fan chair speaks for the fanalysts.** Neither speaks for one source in particular. A take that only one source holds is credited on air.
-- **Closing predictions become "where the coverage is leaning."** The Receipts is retired for now (section 7, the one product call left open).
+- **Closing predictions become "where the coverage is leaning."** The Receipts is retired (section 7; Mike decided December 4, 2026).
 - **Show notes list the sources an episode used, with links** (section 9).
 
 ---
@@ -155,17 +155,17 @@ The host's closing synthesis may end with **where the coverage is leaning**: wha
 
 ---
 
-## 7. The Receipts: retired for now (open product call)
+## 7. The Receipts: retired
 
-**Recommended, and drafted here:** The Receipts is retired. It is not selected by planning, written, or offered as a ritual. Showrunner §11.1's "surface a due prediction", §13's `receipt` job, §15.2, Writing §13.1 and the Character Bible's Receipts definition are inert. No host predictions exist to settle, so the Architecture's `predictions` store simply receives no rows; the frozen Architecture is not changed.
+**Mike's decision, December 4, 2026:** "Retire The Receipts." The Receipts is retired. It is not selected by planning, written, or offered as a ritual. Showrunner §11.1's "surface a due prediction", §13's `receipt` job, §15.2, Writing §13.1 and the Character Bible's Receipts definition are inert. No host predictions exist to settle, so the Architecture's `predictions` store simply receives no rows; the frozen Architecture is not changed.
 
-**Why:**
+**Reasons given with the recommendation he accepted:**
 
 1. **The joke depended on a host being wrong.** "The accused gets a defense" works because the accused is in the room. A pundit being held to account can't answer back.
 2. **It would aim the show at the people it's built on.** Calling out named journalists for misses turns the beat reporters The Desk aggregates into a recurring target, which is both a real-person risk (Claims §16.3) and a bad look for the sources the rights model leans on.
 3. **It costs real build work for a small payoff.** Holding external forecasts to account needs the Architecture's participant-keyed `predictions` store reworked, plus forecast settlement and continuity, before it delivers anything.
 
-**Alternative, if Mike prefers it:** recast The Receipts around pundits' published forecasts. That needs: an Architecture-level change so a tracked prediction can belong to an external holder; settlement of `forecast` claims; a rule that the segment holds a forecast to account, not a person; and a cap on naming individuals.
+**Alternative considered and not chosen:** recast The Receipts around pundits' published forecasts. That needs: an Architecture-level change so a tracked prediction can belong to an external holder; settlement of `forecast` claims; a rule that the segment holds a forecast to account, not a person; and a cap on naming individuals.
 
 **Later option, not selected:** a **consensus check**: an aggregate payoff with no individuals named ("nine of eleven picks had them winning; they lost by twenty"). It is a `desk_derived` count over `forecast` and `event_fact` claims, so it needs no new machinery beyond section 4.
 

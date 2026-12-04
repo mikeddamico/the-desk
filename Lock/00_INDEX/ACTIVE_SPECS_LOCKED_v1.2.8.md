@@ -23,7 +23,7 @@ The table is the complete proposed selection on activation:
 | Writing Build 1-2 Fixture-Profile Addendum | v0.2 | ACTIVE since v1.2.7 (addendum to Writing v0.2.3; version id `writing-fixture-profile-addendum-0.2`) | Builds 2, 6 | New fixed sixteen-key exposure-safe writer-view/2; unchanged legacy prediction/writer-view/1 semantics and v0.1 source bindings |
 | Performance & Render | v0.1.4 | ACTIVE | Builds 2, 7 | Direction/render/takes/assembly, mechanical reroll rule, provider-call ledger relationship |
 | Character Bible | v0.1.4 | ACTIVE | Builds 2, 5 | Character identity, ensemble relationships, shared object of concern |
-| Reporting-Origin Amendment | v0.1 | SELECT ON REVIEWED ACTIVATION (policy id `reporting-origin-0.1`; narrow override of the clauses in its §11) | Builds 2, 5, 6 | Mike's Dec 3, 2026 rule that every host position comes from the reporting; `forecast` claim kind; closing forward look; Receipts retirement; show-notes credits |
+| Reporting-Origin Amendment | v0.1 | SELECT ON REVIEWED ACTIVATION (policy id `reporting-origin-0.1`; narrow override of the clauses in its §11) | Builds 2, 5, 6 | Mike's Dec 3, 2026 rule that every host position comes from the reporting; `forecast` claim kind; closing forward look; Receipts retirement (Mike, Dec 4, 2026); show-notes credits |
 | Engineering Standards & Security | v0.1.3-skeleton | ACTIVE SKELETON | Builds 1-2 | Engineering/security floor, staging/error-tracking proof, provider-call accounting |
 | Hashing, Fingerprints & Text Spans | v0.1.6 | ACTIVE since v1.2.7 (base contract) | Builds 1-2 | All v0.1.5 mechanics retained; adds explicit writer-view/2 and context-v2/raw identities and successor source bindings, no legacy migration |
 | Walking-Skeleton Contract Trace | v0.5.5 | ACTIVE IMPLEMENTATION CONTRACT | Builds 1-2 | Conformance/failure drills; Layer B fixture decisions 1-9 |
@@ -40,7 +40,7 @@ The table is the complete proposed selection on activation:
 
 | Source | Exact repository path | UTF8 bytes | Raw SHA-256 |
 |---|---|---:|---|
-| ReportingOrigin0.1 | Lock/02_ACTIVE_SPECS/The_Desk_Reporting_Origin_Amendment_v0.1.md | 23169 | 8c9e3c5fbd5bb499e36ffbdcd8d77a213b06bd1acf97629828c3cca48bfe8a8b |
+| ReportingOrigin0.1 | Lock/02_ACTIVE_SPECS/The_Desk_Reporting_Origin_Amendment_v0.1.md | 23211 | 7905947677f8b949e0ae95b7732dabfeb1802d01d1ad1f01ee97cf7080b410dc |
 
 The hash identifies the complete file bytes (UTF8, no BOM, LF line endings, one final LF). The amendment contains neither its own hash nor this manifest's identity. The Addendum0.2 and Hashing0.1.6 identities in the v1.2.7 manifest carry forward unchanged.
 
