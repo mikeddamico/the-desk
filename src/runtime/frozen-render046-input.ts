@@ -137,7 +137,7 @@ const SOURCE_PINS: readonly SourceIdentity[] = [
   {
     path: "AGENTS.md",
     bytes: 3188,
-    sha256: "4e010f04ade5c7786dbfa0c44aba368b2b8e42149cca1f3fb8cfa50d97232480",
+    sha256: "8b49dfcb53ac9310a47d57f834abd87fcffa268fb4bcb92ef5e3487123e74249",
   },
   {
     path: "Lock/00_INDEX/ACTIVE_SPECS_LOCKED_v1.2.7.md",

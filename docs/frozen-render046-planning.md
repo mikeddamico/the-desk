@@ -144,7 +144,7 @@ These are documentary/test anchors, not additional runtime-open paths.
 | `Lock/02_ACTIVE_SPECS/The_Desk_Writing_Build_1-2_Fixture_Profile_Addendum_v0.1.md`                |  9920 | `79ea43076b0b5ca68916f8e12ac3457e48c6ad31a9bf5f1c47034fcb1de7f55f` |
 | `Lock/02_ACTIVE_SPECS/The_Desk_Writing_Spec_v0.2.3.md`                                            | 64515 | `62f2a4c5424a39ee445929a47c2ffea070eb3ded40767876ae328fe2dcc42bda` |
 | `Lock/02_ACTIVE_SPECS/The_Desk_Character_Bible_v0.1.4.md`                                         | 31111 | `5e38c5163ffee8757e38fce14a1919caf000f7e2f7c3159b949351d6962b313c` |
-| `AGENTS.md`                                                                                       |  3188 | `4e010f04ade5c7786dbfa0c44aba368b2b8e42149cca1f3fb8cfa50d97232480` |
+| `AGENTS.md`                                                                                       |  3188 | `8b49dfcb53ac9310a47d57f834abd87fcffa268fb4bcb92ef5e3487123e74249` |
 | `Lock/00_INDEX/ACTIVE_SPECS_LOCKED_v1.2.7.md`                                                     | 14069 | `5553a263a3d6b376a732564fb8cb502f65b6643cd05252a5382e349d52341a86` |
 | `Lock/00_INDEX/The_Desk_FINAL_LOCK_README_v1.2.7.md`                                              |  4931 | `1a7a6417da060c63ea1b769fc10f242d1097ebb74bae0e034bbd3d01ef4408f2` |
 | `Lock/00_INDEX/The_Desk_FINAL_LOCK_Activation_Record_v1.2.7.md`                                   |  8513 | `f13f1fea66d8a6ac86bc3b075ffb81f52d8b535b1ba282c1c5c28184f82ae550` |
