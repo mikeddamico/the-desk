@@ -41,7 +41,7 @@ The table is the complete proposed selection on activation:
 
 | Source | Exact repository path | UTF8 bytes | Raw SHA-256 |
 |---|---|---:|---|
-| MorningShowFormat0.1 | Lock/02_ACTIVE_SPECS/The_Desk_Morning_Show_Format_Amendment_v0.1.md | 20392 | e68411cc64f3801383e9524c021e1c3a41e153e734e741da29299c1c6e39f792 |
+| MorningShowFormat0.1 | Lock/02_ACTIVE_SPECS/The_Desk_Morning_Show_Format_Amendment_v0.1.md | 22204 | 14b46bcce7f4f1a44a52caaadccd65d87f2b7681b3a642c3a5e6dc5dd5e9fd1e |
 
 The hash identifies the complete file bytes (UTF8, no BOM, LF line endings, one final LF). The amendment contains neither its own hash nor this manifest's identity. The ReportingOrigin0.1 identity in the v1.2.8 manifest, and the identities it carries forward, are unchanged.
 
@@ -67,4 +67,4 @@ This draft makes none of those pointer changes. Until that merge, v1.2.8 governs
 
 ## Unchanged
 
-Every unresolved item listed in the v1.2.8 manifest stays unresolved, plus the Thesis wording (§9) and ADR-004 (§10.2). No runtime, provider, schema, migration, deployment or merge permission comes with this selection.
+Every unresolved item listed in the v1.2.8 manifest stays unresolved, plus Mike's review of the third Thesis replacement (§9), the minimum-length question (§14) and ADR-004 (§10.2). No runtime, provider, schema, migration, deployment or merge permission comes with this selection.

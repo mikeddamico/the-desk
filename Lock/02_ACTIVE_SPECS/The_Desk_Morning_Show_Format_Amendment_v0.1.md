@@ -14,8 +14,8 @@ The Desk is a personal morning show. Each listener gets one show: an open, hando
 
 - **One show per listener, not one pod per team.** The launch format stops being "one short post-event club show".
 - **Team segments are shared.** Each team gets segments at a few tier lengths, written once and used by every listener who follows that team at that tier.
-- **The bookends are written for the lineup, not the listener.** The open, the handoffs between segments and the close come from the segments' own material and never address the listener (section 6.0). Two listeners with the same lineup get the same bookends.
-- **No set length.** The show is as long as the listener's teams and that day's news make it. Nothing is padded.
+- **The bookends are written for each listener's show.** The open, the handoffs between segments and the close come from the segments' own material and never address the listener (section 6.0). No two listeners are assumed to share a lineup, so nothing is planned around reusing bookends (Mike, December 4, 2026).
+- **Length follows the news, within limits still to be set.** Inside those limits the show runs as long as the lineup and that day's news support, and nothing is padded. A length cap, and possibly a minimum, may later become a product promise; neither is set (Mike, December 4, 2026; section 14).
 - **Tier allocation is a blend** of the listener's own ranking of their teams and how much happened.
 - **Inside a team segment, that team is the shared object of concern**, exactly as the Character Bible describes it today. In the bookends, the anchor is the show itself: "we", the desk and its rundown (Mike's decision, December 4, 2026; section 8.3).
 - **Everything stays reporting-based.** The bookends add no new facts and no new positions.
@@ -36,9 +36,11 @@ The Desk is a personal morning show. Each listener gets one show: an open, hando
 
 > "So we execute the same work in tiered lengths so you can put together (numbers for illustration only) an 8/5/3/1 with open and close and have a ~20 min pod. ... But also, the show doesn't have to be a set length. It can say 'light show today, let's quickly hit our main topic' or whatever." (Mike, December 3, 2026, Eastern time, The Desk channel)
 
+> "I do think we're going to want to set a length cap as a product promise at some point. Perhaps also a minimum length. And as I stated before, the likelihood of two people receiving the exact same lineup (which would also include a perfect match of their rank-ordering of said teams) is so unlikely I don't even think it should be considered." (Mike, December 4, 2026)
+
 That tier allocation blends the listener's ranking with how big each team's day is (section 5) was proposed to Mike in the same conversation; it is a working default, not his decision.
 
-Under Mike's authority order these product decisions outrank the Lock. They do not by themselves change the Product Thesis, which ranks above them; section 9 drafts the matching Thesis wording for his approval.
+Under Mike's authority order these product decisions outrank the Lock. They do not by themselves change the Product Thesis, which ranks above them; section 9 records the matching Thesis wording, which Mike accepted with the two changes above (December 4, 2026).
 
 ---
 
@@ -48,7 +50,7 @@ Under Mike's authority order these product decisions outrank the Lock. They do n
 - **Lineup:** the ordered list of (team, tier, segment) in one listener edition.
 - **Team segment:** a shared, self-contained piece of programming about one team for one delivery window, at one tier.
 - **Tier:** a segment length class. Launch tiers are `long`, `medium`, `short` and `rapid`. Their target durations are configuration, not spec.
-- **Bookends:** the show open, the handoffs and the show close. They are written per lineup, the only writing not shared by every follower of a team.
+- **Bookends:** the show open, the handoffs and the show close. They are written for each listener edition, the only writing not shared by every follower of a team.
 - **Delivery window:** the period a listener edition covers, normally the time since that listener's previous edition.
 
 ---
@@ -114,7 +116,7 @@ A big day for a low-ranked team can raise its tier; a quiet day for a top-ranked
 
 ## 6. Bookends
 
-The bookends are the only writing that isn't shared by every follower of a team.
+The bookends are the only writing that isn't shared by every follower of a team. They are written fresh for each listener edition.
 
 ### 6.0 No address of the listener
 
@@ -134,13 +136,13 @@ A hard rule for the open, the handoffs and the close, and for every team segment
 - the lineup: teams, tiers, running order;
 - for each segment: its title line, its recap-and-turn, its forward look if any, its mood at the start and end, and the frozen claims those parts use.
 
-Nothing about the listener is an input: no name, no preference, no history. Because the bookends depend only on the lineup, two editions with the same lineup reuse the same bookends.
+Nothing else about the listener is an input: no name, no preference, no history.
 
 No per-listener evidence package is built. The bookends may use only claims already frozen for the segments they introduce. Reporting-Origin v0.1 applies in full: the bookends voice no position the segments don't already carry.
 
 ### 6.1 Show open
 
-The cast's cold open, the sting, then the rundown in the show's own voice (section 6.0's example). The cold-open banter is not team-specific and may be drawn from a small shared daily pool; the rundown lines are written per lineup.
+The cast's cold open, the sting, then the rundown in the show's own voice (section 6.0's example). The cold-open banter is not team-specific and may be drawn from a small shared daily pool; the rundown lines are written for each edition.
 
 ### 6.2 Handoffs
 
@@ -152,7 +154,7 @@ Where things stand across the stories the show covered, the single forward look 
 
 ### 6.4 Continuity
 
-The bookends make no cross-episode callbacks: they are reused across listeners whose histories differ. Callbacks inside a shared segment may refer only to that team's published shared segments. Never invent a shared past.
+The bookends make no cross-episode callbacks: a callback would need the listener's history, which is not an input (section 6), so it could only be invented. Callbacks inside a shared segment may refer only to that team's published shared segments. Never invent a shared past.
 
 ---
 
@@ -180,14 +182,14 @@ In the bookends the shared object is the show itself: the desk, its rundown and 
 
 ---
 
-## 9. Product Thesis wording for Mike's approval
+## 9. Product Thesis wording
 
 The listener is never addressed on air (amendment §6.0); the Thesis should say so where it describes personalization.
 
-The Thesis ranks above the Lock, so this amendment cannot change it. Proposed replacements, for Mike to accept or edit:
+The Thesis ranks above the Lock, so this amendment cannot change it. Mike accepted the first two replacements on December 4, 2026, asking for two changes: leave room for a future length cap and minimum, and treat the bookends as written per listener. Both are made below. The third replacement follows from the second and is folded in for his review. All three are applied to the Thesis alongside this draft.
 
-- **§6, replace** "Because the user chooses depth per team, separate episodes remain natural. The Desk is not promising to optimize one continuous 25-minute audio block unless a future product explicitly does so." **with** "The listener chooses and ranks their teams; The Desk assembles one show from shared team segments at the tier each team earns that day, with an open, handoffs and a close that never address the listener. The show has no set length."
-- **§11, replace** "The feed can be personal while the media is shared." **with** "The lineup is personal; the media is shared. Team segments are shared by everyone who follows a team, and bookends by everyone with the same lineup." Keep the rest of §11: the economics still depend on many listeners sharing each team segment, and the bookends are generated per lineup, never per listener.
+- **§6, replace** "Because the user chooses depth per team, separate episodes remain natural. The Desk is not promising to optimize one continuous 25-minute audio block unless a future product explicitly does so." **with** "The listener chooses and ranks their teams; The Desk assembles one show from shared team segments at the tier each team earns that day, with an open, handoffs and a close that never address the listener. Its length follows the day's news and nothing is padded; a length cap, and perhaps a minimum, may later become a product promise."
+- **§11, replace** "The feed can be personal while the media is shared." **with** "The lineup is personal; the media is shared. Team segments are shared by everyone who follows a team; only the short open, handoffs and close are written for each listener, and they never address the listener." Keep the rest of §11, where the economics still depend on many listeners sharing each team segment, except one line: **replace** "This is bounded variation, not one-generation-per-user personalization." **with** "Team segments are bounded variation, not one-generation-per-user personalization; only the bookends are written per listener."
 
 ---
 
@@ -200,7 +202,7 @@ The Thesis ranks above the Lock, so this amendment cannot change it. Proposed re
 
 ### 10.2 What needs new work before assembly is built
 
-- **ADR-004, Listener Assembly (to be written).** The Architecture has no entity for a listener edition, a lineup, a segment tier, or lineup-keyed bookend artifacts and their audit records. An ADR must add them before Build work on assembly starts.
+- **ADR-004, Listener Assembly (to be written).** The Architecture has no entity for a listener edition, a lineup, a segment tier, or per-edition bookend artifacts and their audit records. An ADR must add them before Build work on assembly starts.
 - **New configuration:** rundown template `team-segment-v1` (tiers and their bands) and `listener-edition-v1` (open, handoffs, close).
 - **Writer inputs for bookends:** the bounded input set in section 6, as a new writer-view.
 
@@ -214,13 +216,13 @@ The Thesis ranks above the Lock, so this amendment cannot change it. Proposed re
 6. A high-consequence day for a listener's lowest-ranked team raises its tier; a quiet day for the top-ranked team can lower it.
 7. A bookend containing a cross-episode callback fails.
 8. Any line in a bookend or segment that addresses the listener ("you", "your", a name, "thanks for listening") fails as `listener_address`. A deterministic check flags every second-person word in bookends for the audit; the audit clears host-to-host and generic uses.
-9. Two editions with the same lineup reuse byte-identical bookends.
+9. A bookend whose writer view holds any listener input beyond the lineup (a name, a preference, a history) fails.
 
 ---
 
 ## 11. Cost note
 
-The only writing not shared by a team's followers is the bookends, and they are shared by every listener with the same lineup. Keeping the bookend inputs to section 6's set, and drawing cold-open banter from a shared pool, keeps that cost small; lineup reuse lowers it further as listeners grow. Shared segments cost once per team, per tier and per window, however many listeners hear them. This note is guidance for ADR-004, not a budget.
+The only writing not shared by a team's followers is the bookends, written once per listener edition, so their cost grows with listeners. Keeping their inputs to section 6's set, and drawing cold-open banter from a shared pool, keeps it small. Shared segments cost once per team, per tier and per window, however many listeners hear them. This note is guidance for ADR-004, not a budget.
 
 ---
 
@@ -229,9 +231,9 @@ The only writing not shared by a team's followers is the bookends, and they are 
 | Owner and clause | Current | Under this amendment |
 |---|---|---|
 | Showrunner 0.1.3 §8.1 | "The launch post-event show should normally have" one central question and one or two secondary beats | Applies to a `long` team segment. Shorter tiers select fewer beats (§4.3) |
-| Showrunner 0.1.3 §14 | Launch target "a short post-event show, currently roughly 8-12 minutes" | No show-level target length; per-tier bands are configuration (§3, §4.4) |
+| Showrunner 0.1.3 §14 | Launch target "a short post-event show, currently roughly 8-12 minutes" | No show-level target length yet; a cap and possibly a minimum may later be promised (§0, §14). Per-tier bands are configuration (§3, §4.4) |
 | Showrunner 0.1.3, Launch configuration registry | `post-event-launch-v2` is the launch template | Retained for Builds 1-2; product launch adds `team-segment-v1` and `listener-edition-v1` (§10) |
-| Showrunner 0.1.3 §33; Writing 0.2.3 §32; Writing Craft 0.1 §16; Evidence Package 0.2.2 §34 | Personalized per-listener programming, scripts, comprehension strategies or packages are deferred | Lineup-keyed bookends are in scope, bounded by §6. Per-listener scripts and evidence packages stay deferred |
+| Showrunner 0.1.3 §33; Writing 0.2.3 §32; Writing Craft 0.1 §16; Evidence Package 0.2.2 §34 | Personalized per-listener programming, scripts, comprehension strategies or packages are deferred | Per-edition bookends are in scope, bounded by §6. Per-listener team segments and evidence packages stay deferred |
 | Writing 0.2.3 §4.10; Writing Craft 0.1 §2 | Launch format is "short post-event analysis" | The launch format is the listener edition; post-event analysis is how a `long` team segment works on a match day |
 | Writing 0.2.3 §15 | Closing synthesis at the end of the episode | Each segment ends on a recap-and-turn; the show-level synthesis moves to the show close (§6.3) |
 | Evidence Package 0.2.2 §7 | One post-match package usually covers one event and one club | Default is one team over a delivery window (§7) |
@@ -250,3 +252,9 @@ The only writing not shared by a team's followers is the bookends, and they are 
 - Performance & Render owns how segments and bookends are voiced and joined.
 - Builds 1-2 scope, fixtures, pins and identities are unchanged.
 - The `rapid` tier shape (§4.3) is a creative default pending review, not a locked decision.
+
+---
+
+## 14. Open questions
+
+- **A minimum length against no padding.** If a minimum length becomes a product promise, a quiet news day can leave less worthwhile material than the minimum. Reporting-Origin and section 4.4 forbid filling the gap, so the two would collide. Not decided; a later decision has to say which gives way, or what else fills the time (for example, more teams from the listener's list). Raised with Mike, December 4, 2026.

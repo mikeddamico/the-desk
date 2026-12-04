@@ -164,7 +164,7 @@ Long versions expand the programming budget and use more worthwhile evidence, co
 
 The user may be shown approximate duration for expectation-setting without being forced to think like a producer.
 
-Because the user chooses depth per team, separate episodes remain natural. The Desk is not promising to optimize one continuous 25-minute audio block unless a future product explicitly does so.
+The listener chooses and ranks their teams; The Desk assembles one show from shared team segments at the tier each team earns that day, with an open, handoffs and a close that never address the listener. Its length follows the day's news and nothing is padded; a length cap, and perhaps a minimum, may later become a product promise.
 
 7. Show choice: the consumer should choose a show, not an AI setting
 
@@ -328,7 +328,7 @@ Likewise, the existing Tully/Gaz/Simon personality architecture was intentionall
 
 One of the strongest architectural/product principles is:
 
-The feed can be personal while the media is shared.
+The lineup is personal; the media is shared. Team segments are shared by everyone who follows a team; only the short open, handoffs and close are written for each listener, and they never address the listener.
 
 The listener's feed is individualized.
 
@@ -338,7 +338,7 @@ If 2,000 people choose the same team, depth and show, they should all receive th
 
 A user-specific feed simply points at the appropriate shared editions.
 
-This is bounded variation, not one-generation-per-user personalization.
+Team segments are bounded variation, not one-generation-per-user personalization; only the bookends are written per listener.
 
 That distinction is essential to the economics.
 
