@@ -30,6 +30,8 @@ The Desk is a personal morning show. Each listener gets one show: an open, hando
 
 > "I don't think there's a 'your' in the show. I think that's where it enters the uncanny valley. ... My instinct is, I don't think there's any literal second-person in the script, it's more like you've tuned into a podcast that just happens to be covering *only* the teams you care about." (Mike, December 4, 2026)
 
+> "I still think there's room for something like 'busy morning for Spurs, Sharks, and Triestina lovers… lots to cover…' It's more about the subtle implication that this is a podcast with more than one listener." (Mike, December 4, 2026)
+
 Recorded with these in The Desk channel's notes, December 3, 2026: tier lengths like 8/5/3/1 minutes plus an open and close are illustrative, not fixed; the show doesn't have to be a set length; tier allocation is a blend. The wording of those three is to be checked against his messages before activation.
 
 Under Mike's authority order these product decisions outrank the Lock. They do not by themselves change the Product Thesis, which ranks above them; section 9 drafts the matching Thesis wording for his approval.
@@ -115,6 +117,9 @@ A hard rule for the open, the handoffs and the close, and for every team segment
 - The show speaks as a show: "we", meaning the desk and its rundown. "A lot to get through today, from a rough afternoon for Spurs to a goal-fest for the Rangers. We'll start with Spurs."
 - Not covered by the rule: hosts addressing each other ("you're not serious, Gaz"), and the generic "you" of ordinary speech ("you could feel the nerves"), which addresses no one. A generic "you" that could be heard as aimed at the listener is rewritten.
 - The listener's lineup decides what is covered and in what order. It is never explained on air.
+- Allowed: the audience in the third person plural, as any show with many listeners talks about its audience ("Spurs fans had a long afternoon", "a good night to be a Sharks person"). It implies many listeners, not one (Mike, December 4, 2026).
+
+**Seam-test variant, not yet decided.** (A) The open names the edition's whole team mix in one line ("A busy morning for Spurs, Sharks and Triestina people, and a lot to cover"). (B) The open stays general, and each fan base is named at its own segment's handoff. The risk in A is that an unusual combination named together reveals that the show was assembled for one listener, the opposite of what the plural is for. The seam test plays both and decides.
 
 **Inputs, and nothing else:**
 

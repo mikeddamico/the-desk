@@ -41,7 +41,7 @@ The table is the complete proposed selection on activation:
 
 | Source | Exact repository path | UTF8 bytes | Raw SHA-256 |
 |---|---|---:|---|
-| MorningShowFormat0.1 | Lock/02_ACTIVE_SPECS/The_Desk_Morning_Show_Format_Amendment_v0.1.md | 18040 | 2e4a7514a43a63e95140435a051dffddc8439ef81f0232580a89f32fdd5aef59 |
+| MorningShowFormat0.1 | Lock/02_ACTIVE_SPECS/The_Desk_Morning_Show_Format_Amendment_v0.1.md | 18984 | 17e058dd160716201b6b378230a454ad9ff28e78af80cf487e313da327cf3f43 |
 
 The hash identifies the complete file bytes (UTF8, no BOM, LF line endings, one final LF). The amendment contains neither its own hash nor this manifest's identity. The ReportingOrigin0.1 identity in the v1.2.8 manifest, and the identities it carries forward, are unchanged.
 
