@@ -24,7 +24,7 @@ The table is the complete proposed selection on activation:
 | Performance & Render | v0.1.4 | ACTIVE | Builds 2, 7 | Direction/render/takes/assembly, mechanical reroll rule, provider-call ledger relationship |
 | Character Bible | v0.1.4 | ACTIVE | Builds 2, 5 | Character identity, ensemble relationships, shared object of concern |
 | Reporting-Origin Amendment | v0.1 | ACTIVE since v1.2.8 (policy id `reporting-origin-0.1`) | Builds 2, 5, 6 | Mike's Dec 3, 2026 rule that every host position comes from the reporting; `forecast` claim kind; closing forward look; Receipts retirement (Mike, Dec 4, 2026); show-notes credits |
-| Morning Show Format Amendment | v0.1 | SELECT ON REVIEWED ACTIVATION (policy id `morning-show-format-0.1`; narrow override of the clauses in its §12) | Builds 3-6 | Mike's Dec 3-4, 2026 personal morning show format: one listener edition of shared team segments at tiered lengths with personal bookends; tier blend; package default per team and window; club anchor scoped to segments |
+| Morning Show Format Amendment | v0.1 | SELECT ON REVIEWED ACTIVATION (policy id `morning-show-format-0.1`; narrow override of the clauses in its §12) | Builds 3-6 | Mike's Dec 3-4, 2026 personal morning show format: one listener edition of shared team segments at tiered lengths with bookends that never address the listener (Mike, Dec 4, 2026); tier blend; package default per team and window; club anchor scoped to segments |
 | Engineering Standards & Security | v0.1.3-skeleton | ACTIVE SKELETON | Builds 1-2 | Engineering/security floor, staging/error-tracking proof, provider-call accounting |
 | Hashing, Fingerprints & Text Spans | v0.1.6 | ACTIVE since v1.2.7 (base contract) | Builds 1-2 | All v0.1.5 mechanics retained; adds explicit writer-view/2 and context-v2/raw identities and successor source bindings, no legacy migration |
 | Walking-Skeleton Contract Trace | v0.5.5 | ACTIVE IMPLEMENTATION CONTRACT | Builds 1-2 | Conformance/failure drills; Layer B fixture decisions 1-9 |
@@ -41,7 +41,7 @@ The table is the complete proposed selection on activation:
 
 | Source | Exact repository path | UTF8 bytes | Raw SHA-256 |
 |---|---|---:|---|
-| MorningShowFormat0.1 | Lock/02_ACTIVE_SPECS/The_Desk_Morning_Show_Format_Amendment_v0.1.md | 16037 | db573fb83b5e171638dc54111a5c1f2441a13c09fdb0bd82e8b959c13ff40b8f |
+| MorningShowFormat0.1 | Lock/02_ACTIVE_SPECS/The_Desk_Morning_Show_Format_Amendment_v0.1.md | 18040 | 2e4a7514a43a63e95140435a051dffddc8439ef81f0232580a89f32fdd5aef59 |
 
 The hash identifies the complete file bytes (UTF8, no BOM, LF line endings, one final LF). The amendment contains neither its own hash nor this manifest's identity. The ReportingOrigin0.1 identity in the v1.2.8 manifest, and the identities it carries forward, are unchanged.
 
@@ -67,4 +67,4 @@ This draft makes none of those pointer changes. Until that merge, v1.2.8 governs
 
 ## Unchanged
 
-Every unresolved item listed in the v1.2.8 manifest stays unresolved, plus the bookends' anchor (amendment §8.3), the Thesis wording (§9) and ADR-004 (§10.2). No runtime, provider, schema, migration, deployment or merge permission comes with this selection.
+Every unresolved item listed in the v1.2.8 manifest stays unresolved, plus the Thesis wording (§9) and ADR-004 (§10.2). No runtime, provider, schema, migration, deployment or merge permission comes with this selection.
