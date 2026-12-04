@@ -20,6 +20,7 @@ The amendment's exact byte count and SHA-256 are in the manifest. `AGENTS.md` ch
 
 - December 3, 2026: Mike decided that everything in The Desk is based in reporting, including opinions and predictions (quoted in the amendment §1).
 - December 4, 2026: Mike decided to retire The Receipts ("Retire The Receipts").
+- December 4, 2026: Mike added that The Receipts was left over from the earlier per-team mini-pod concept and that the personal morning show's forward-looking talk is about how stories develop and the next game, as the coverage frames them (amendment §6, §7).
 - Mike's merge of this change is the approval of v1.2.8.
 
 ## Unchanged

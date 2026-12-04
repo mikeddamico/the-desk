@@ -40,7 +40,7 @@ The table is the complete proposed selection on activation:
 
 | Source | Exact repository path | UTF8 bytes | Raw SHA-256 |
 |---|---|---:|---|
-| ReportingOrigin0.1 | Lock/02_ACTIVE_SPECS/The_Desk_Reporting_Origin_Amendment_v0.1.md | 23211 | 7905947677f8b949e0ae95b7732dabfeb1802d01d1ad1f01ee97cf7080b410dc |
+| ReportingOrigin0.1 | Lock/02_ACTIVE_SPECS/The_Desk_Reporting_Origin_Amendment_v0.1.md | 24640 | 0b403963e99f5b8153d09493483d636efd1e7506b4ec013b7e55959f17d30477 |
 
 The hash identifies the complete file bytes (UTF8, no BOM, LF line endings, one final LF). The amendment contains neither its own hash nor this manifest's identity. The Addendum0.2 and Hashing0.1.6 identities in the v1.2.7 manifest carry forward unchanged.
 

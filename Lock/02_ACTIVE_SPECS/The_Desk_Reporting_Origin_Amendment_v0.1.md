@@ -14,10 +14,10 @@ Everything a Desk host says about a sporting question comes from the reporting. 
 
 - **Facts** keep the rules they already have.
 - **Opinions and verdicts** must be a position someone in the coverage actually holds.
-- **Predictions** must be a forecast someone in the coverage actually made.
+- **Forward-looking talk** (how a story is likely to develop, what to watch in the next game) must be what the coverage actually expects.
 - **The hosts still sound like hosts.** Wording, questions, jokes, metaphor, rhythm and which arguments to put against each other stay original.
 - **The analyst chair speaks for the journalists and analysts. The fan chair speaks for the fanalysts.** Neither speaks for one source in particular. A take that only one source holds is credited on air.
-- **Closing predictions become "where the coverage is leaning."** The Receipts is retired (section 7; Mike decided December 4, 2026).
+- **Closing predictions become an optional forward look:** where the coverage thinks each story is heading and what it says to watch in the next game. The Desk is a personal morning show, not a picks show. The Receipts is retired (section 7; Mike decided December 4, 2026).
 - **Show notes list the sources an episode used, with links** (section 9).
 
 ---
@@ -109,7 +109,7 @@ Added to the Claims §5 registry.
 
 | Kind | Meaning | Typical support |
 |---|---|---|
-| `forecast` | A forward-looking position published by an external holder | The holder's published pick, projection or forecast |
+| `forecast` | A forward-looking position published by an external holder | The holder's published expectation of how a story will develop, or of an upcoming game |
 
 Minimum logical fields beyond the common claim fields:
 
@@ -124,7 +124,8 @@ published_at
 Rules:
 
 - A `forecast` claim is speakable only as the holder's forecast, never as present fact (Claims §19.3's first sentence carries over).
-- Several forecasts on the same question may be counted by a `desk_derived` claim ("seven of the nine beat writers have the Eagles"). That count is a fact about the coverage and follows Claims §12.
+- Most `forecast` claims are about how a story will develop (a job under pressure, a player's role, a transfer, a title race) or about the next game as the previews frame it. A score or result pick is only one kind, and research does not go looking for them.
+- Several forecasts on the same question may be counted by a `desk_derived` claim ("most of the beat expects him to keep the job through January"). That count is a fact about the coverage and follows Claims §12.
 - Betting markets and other silent inputs no longer calibrate host predictions, because hosts no longer make any. A licensed market line may only be spoken where it is itself an assertable claim.
 
 No new kind is needed for opinions: `analysis` claims carry them, with the holder recorded.
@@ -136,7 +137,7 @@ No new kind is needed for opinions: `analysis` claims carry them, with the holde
 Under this rule, the show can only argue what research has harvested. Research and package construction must therefore extract positions, not just facts:
 
 - For each selected beat: the leading arguments, notable singular takes, and supporter positions, each as a position claim with its holder.
-- Published forecasts relevant to the next event or window, as `forecast` claims.
+- Forward-looking positions: how the coverage expects each selected story to develop, and what previews say to watch in the next game, as `forecast` claims.
 - Where the coverage disagrees, the competing positions (Decision Record §15.1), so earned disagreement has two real sides.
 
 This extends Decision Record §13.1 ("Source preparation must recover the actual arguments") from guidance to a package requirement. The Evidence Package and Coverage Commissioning owners need matching wording when they are next revised; until then this section governs.
@@ -145,19 +146,22 @@ This extends Decision Record §13.1 ("Source preparation must recover the actual
 
 ## 6. Closing forward look (replaces closing predictions)
 
-The host's closing synthesis may end with **where the coverage is leaning**: what's worth watching next and the leading forecasts in the reporting.
+The Desk is a personal morning show. Its forward-looking talk is about how stories are likely to develop and what to watch in the next game, both as the coverage frames them. Predictions in the scores, wins and losses sense are not a feature.
+
+The host's closing synthesis may end with a **forward look**: where the coverage thinks each story is heading and what it says to watch next.
 
 - Optional. The Showrunner selects it only when the package holds relevant `forecast` or forward-looking `analysis` claims.
 - No fixed count. "Three predictions" is retired.
-- Leading forecasts may be summarized in aggregate ("most of the beat has them covering; the national folks don't"). Singular forecasts are credited.
-- If a host is asked for a pick, the answer is where the coverage leans, in their voice. A host never gives a pick of their own.
+- Where the coverage agrees, the forward look may be summarized in aggregate ("most of the beat thinks the job is safe through January; the national writers aren't so sure"). A singular expectation is credited.
+- A score or result pick is spoken only when the coverage's previews make one and it serves the story, and only as the coverage's pick.
+- If a host is asked what happens next, the answer is where the coverage thinks it's heading, in their voice. A host never gives a pick of their own.
 - No `prediction_candidates[]` are emitted (section 10.3).
 
 ---
 
 ## 7. The Receipts: retired
 
-**Mike's decision, December 4, 2026:** "Retire The Receipts." The Receipts is retired. It is not selected by planning, written, or offered as a ritual. Showrunner §11.1's "surface a due prediction", §13's `receipt` job, §15.2, Writing §13.1 and the Character Bible's Receipts definition are inert. No host predictions exist to settle, so the Architecture's `predictions` store simply receives no rows; the frozen Architecture is not changed.
+**Mike's decision, December 4, 2026:** "Retire The Receipts." Mike added the same day that The Receipts was left over from an earlier concept of per-team mini-pods, closer to The Match Report, and that the personal morning show has no use for predictions in the old sense (section 6). The Receipts is retired. It is not selected by planning, written, or offered as a ritual. Showrunner §11.1's "surface a due prediction", §13's `receipt` job, §15.2, Writing §13.1 and the Character Bible's Receipts definition are inert. No host predictions exist to settle, so the Architecture's `predictions` store simply receives no rows; the frozen Architecture is not changed.
 
 **Reasons given with the recommendation he accepted:**
 
@@ -175,13 +179,13 @@ The host's closing synthesis may end with **where the coverage is leaning**: wha
 
 These apply to both casts by chair.
 
-- **Host (Tully / Alex).** "Asked for a verdict or a prediction, she picks a side cleanly" becomes: asked for a verdict, she says cleanly where the weight of the coverage falls; asked for a prediction, she gives the coverage's lean. "How she loses: predictions" is removed. Writing §10.1's "sharpen or slightly overstate a position to test it" is allowed only in question form ("So you're saying bench him?"), never as an assertion.
+- **Host (Tully / Alex).** "Asked for a verdict or a prediction, she picks a side cleanly" becomes: asked for a verdict, she says cleanly where the weight of the coverage falls; asked what happens next, she gives where the coverage thinks the story is heading. "How she loses: predictions" is removed. Writing §10.1's "sharpen or slightly overstate a position to test it" is allowed only in question form ("So you're saying bench him?"), never as an assertion.
 - **Analyst chair (Gaz / Glenn).** "Concedes the call, defends the reasoning" now describes conceding within an episode when a stronger sourced point lands against the line he was carrying. Grading ("a C-minus, and that's generous") is rhetoric on a carried assessment, not a grade of his own.
 - **Fan chair (Simon / Nico).** The doomed prophecy ("They'll concede in the ninetieth") is legal only as rhetoric voicing a sourced supporter dread (`mood` claim). It is never stored, tracked or settled as a prediction.
 - **Sport Court.** Sides already come from the coverage. The verdict now rules where the weight of the coverage falls and names the losing side's best point. If the coverage is genuinely even, the court is hung, and saying so is the verdict.
 - **Geek of the Week, A Small Request.** Already source-bound; unchanged.
 - **Cold open.** "Who lost last week's predictions" is removed as a tangent source. Low-stakes, non-sporting banter on packaged material stays rhetoric; any sporting judgment in it needs a position claim.
-- **The wrap.** "Where things stand, what's next, three predictions, the sign-off" becomes "where things stand, what's next, where the coverage is leaning (optional), the sign-off".
+- **The wrap.** "Where things stand, what's next, three predictions, the sign-off" becomes "where things stand, what's next, the forward look (optional), the sign-off".
 - **US cast document.** Alex's "own sporting judgment ... state an opinion", and Glenn's and Nico's "Response to being wrong" built around their own predictions, are read through this section. That document lives in Drive and needs a matching note when it is next revised.
 
 ---
@@ -220,7 +224,7 @@ The writer input's "prediction instructions" become "forward-look instructions":
 3. **Singular take:** a position held by one outlet fails unless spoken with attribution.
 4. **Strength ceiling:** support says "questionable"; script says "indefensible, and he should be fired". Fails on certainty and scope.
 5. **Host pick:** "I've got them by a touchdown" with no `forecast` claim fails.
-6. **Coverage lean:** "Most of the beat has them covering" passes when backed by a `desk_derived` count over `forecast` claims.
+6. **Forward look:** "Most of the beat thinks the job is safe through January" passes when backed by a `desk_derived` count over `forecast` claims.
 7. **Conditional forecast:** "If they keep this up, they miss the playoffs" fails unless a source makes that point; the same idea as a question passes.
 8. **Fan overreach:** one supporter blog becoming "fans are demanding his head" fails (Claims §13).
 9. **Doomed prophecy:** Nico's comic dread passes when backed by a `mood` claim, and creates no prediction record.
@@ -251,7 +255,7 @@ Each clause below keeps its file and bytes. Where this amendment is selected, th
 | Writing 0.2.3 §13.1 | The Receipts | Retired (§7). |
 | Writing 0.2.3 §15 | Closing synthesis | Unchanged, plus the optional forward look (§6). |
 | Showrunner 0.1.3 §11.1 | "surface a due prediction for Receipts" | Inert (§7). |
-| Showrunner 0.1.3 §13 | Jobs `receipt`, `predict` | `receipt` retired; `predict` becomes `coverage lean` (§6). |
+| Showrunner 0.1.3 §13 | Jobs `receipt`, `predict` | `receipt` retired; `predict` becomes `forward look` (§6). |
 | Showrunner 0.1.3 §15.1-15.2 | The Receipts feature | Retired (§7). |
 | Showrunner 0.1.3 §17 | Prediction task/target; "exact prediction and wording are Writing outputs" | The planner selects sourced forecasts for the forward look; no prediction is produced (§6). |
 | Craft 0.1 §6.1 | "Hypothetical framing is allowed" | Narrowed by §3.7. |
@@ -290,6 +294,8 @@ EVERYTHING COMES FROM THE REPORTING.
   Host = frames, asks, and says where the weight of the coverage falls.
 - If only one source holds a take, credit it out loud ("The Athletic's beat writer has it as...").
   If several hold it, voice it without naming anyone.
-- No host picks. For the forward look, say where the coverage is leaning.
+- No host picks. The forward look is where the coverage thinks each story is heading
+  and what it says to watch in the next game. A score pick only as the coverage's,
+  and only when it serves the story.
 - Questions are free. If the coverage has no answer, leave it open or drop it.
 ```

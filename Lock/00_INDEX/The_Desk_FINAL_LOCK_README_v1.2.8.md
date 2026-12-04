@@ -17,7 +17,7 @@ One owner is added: `02_ACTIVE_SPECS/The_Desk_Reporting_Origin_Amendment_v0.1.md
 
 - Every host position needs a position claim (`analysis`, `forecast` or `mood`) with its holder recorded.
 - Leading arguments may be voiced without naming a source; singular takes are credited on air.
-- Closing predictions become an optional "where the coverage is leaning" forward look.
+- Closing predictions become an optional forward look: where the coverage thinks each story is heading and what it says to watch in the next game.
 - The Receipts is retired (Mike, December 4, 2026).
 - Show notes credit every source the episode used, with links.
 
